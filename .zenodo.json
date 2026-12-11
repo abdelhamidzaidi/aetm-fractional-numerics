@@ -1,0 +1,26 @@
+{
+  "title": "Two-sided auto event-triggered impulsive control: numerical experiments",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Python code that reproduces every table and data figure of the numerical section of the manuscript <em>Two-sided auto event-triggered impulsive control for exponential stabilization of reset-memory fractional-order systems</em> (AIMS Mathematics, manuscript Math-31812). The script simulates the reset-memory Caputo closed loop under the auto event-triggered mechanism and under fixed-offset triggering, on the fractional-order Ma-Chen financial system, with the Adams-Bashforth-Moulton predictor-corrector scheme restarted at every event. The archive also contains the generated figures, the table rows and the raw numbers (results.json).</p>",
+  "creators": [
+    {
+      "name": "Zaidi, Abdelhamid Taieb",
+      "affiliation": "Department of Mathematics, College of Science, Qassim University, Buraydah 51452, Saudi Arabia",
+      "orcid": "0000-0003-1305-4959"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "fractional derivatives",
+    "Caputo derivative",
+    "event-triggered impulsive control",
+    "auto-triggering",
+    "Zeno behavior",
+    "exponential stabilization",
+    "actuation delay",
+    "financial chaotic systems"
+  ],
+  "language": "eng"
+}
