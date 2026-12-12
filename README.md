@@ -27,7 +27,7 @@ python aetm_fractional_numerics.py --out results   # write the outputs to anothe
 
 Each run writes
 
-- `figures/`: the PDF figures of the manuscript (and a PNG preview of each),
+- `figures/`: the PDF figures of the manuscript,
 - `tables/`: the body rows of every table, in the LaTeX format used in the manuscript,
 - `results.json`: all raw numbers.
 
